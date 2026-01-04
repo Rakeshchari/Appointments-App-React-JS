@@ -1,0 +1,61 @@
+/* EACH CARD */
+li {
+  border: 1px solid #000000; /* black border */
+  border-radius: 10px;
+  padding: 16px;
+  width: 30%; /* 3 cards per row */
+  box-sizing: border-box;
+  margin-bottom: 20px;
+  background-color: #ffffff;
+}
+
+/* TITLE + STAR ROW */
+li > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* TITLE */
+li h1 {
+  font-size: 16px;
+  color: #171f46;
+  margin: 0;
+}
+
+/* STAR BUTTON */
+li button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+/* STAR IMAGE */
+li img {
+  width: 20px;
+  height: 20px;
+}
+
+/* DATE ROW */
+li p {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #7e858e;
+}
+
+/* CARD GRID */
+ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 0;
+  list-style-type: none;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 768px) {
+  li {
+    width: 100%;
+  }
+}
